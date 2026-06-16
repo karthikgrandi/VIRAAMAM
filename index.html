@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="VIRAAMAM Cafe — Premium cafe at MRO Office Circle, Venkatagiri. Coffee, Momos, Pizza, Bubble Tea & more. Call 7416674176." />
+  <meta name="keywords" content="VIRAAMAM cafe, Venkatagiri cafe, bubble tea, momos, pizza, coffee, MRO office circle" />
+  <meta name="author" content="VIRAAMAM Cafe" />
+  <meta property="og:title" content="VIRAAMAM Cafe — Where Every Bite Tells a Story" />
+  <meta property="og:description" content="Premium cafe at MRO Office Circle, Venkatagiri. 77+ menu items." />
+  <meta property="og:type" content="website" />
+  <title>VIRAAMAM Cafe — Food & Beverages | Venkatagiri</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Inter:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ══ SCROLL PROGRESS ══ -->
+  <div id="scroll-progress-bar" aria-hidden="true"></div>
+
+  <!-- ══ NAVIGATION ══ -->
+  <nav id="navbar" role="navigation" aria-label="Main navigation">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo" aria-label="VIRAAMAM Home">
+        <span class="logo-icon">✦</span>
+        <span class="logo-text">VIRAAMAM</span>
+        <span class="logo-sub">CAFÉ</span>
+      </a>
+      <ul class="nav-links" id="nav-links" role="list">
+        <li><a href="#hero"    class="nav-link">Home</a></li>
+        <li><a href="#offers"  class="nav-link">Offers</a></li>
+        <li><a href="#menu"    class="nav-link">Menu</a></li>
+        <li><a href="#stats"   class="nav-link">About</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+        <li><a href="#terms"   class="nav-link">T&amp;C</a></li>
+      </ul>
+      <div class="nav-right">
+        <a href="admin.html" class="admin-nav-btn" aria-label="Admin panel">
+          <i class="fa-solid fa-lock" aria-hidden="true"></i>
+          <span>Admin</span>
+        </a>
+        <button class="nav-toggle" id="nav-toggle" aria-label="Toggle mobile menu" aria-expanded="false" aria-controls="nav-links">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ══ SCROLLING MARQUEE HERO STRIP ══ -->
+  <div class="hero-marquee-wrap" aria-label="Menu categories" aria-hidden="true">
+    <div class="hero-marquee">
+      <div class="marquee-track" id="marquee-track">
+        <!-- Injected by JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- ══ HERO SECTION ══ -->
+  <section id="hero" class="hero-section" aria-label="Hero section">
+    <canvas id="particle-canvas" aria-hidden="true"></canvas>
+    <div class="hero-orbs" aria-hidden="true">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="orb orb-3"></div>
+      <div class="orb orb-4"></div>
+      <div class="orb orb-5"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">✦ MRO Office Circle, Venkatagiri · Ph: 7416674176 ✦</p>
+      <h1 class="hero-headline">
+        Where Every Bite<br />
+        <em>Tells a Story</em>
+      </h1>
+      <p class="hero-subheading">Premium Cafe Experience — Crafted with Passion</p>
+
+      <div class="hero-cta-group">
+        <a href="#menu"    class="btn btn-primary shimmer-btn" id="hero-explore-btn">
+          <span>Explore Menu</span>
+          <i class="fa-solid fa-utensils" aria-hidden="true"></i>
+        </a>
+        <a href="#contact" class="btn btn-secondary" id="hero-visit-btn">
+          <span>Visit Us</span>
+          <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+        </a>
+      </div>
+
+      <!-- Scrolling food ticker — bottom of hero -->
+      <div class="hero-ticker" aria-hidden="true">
+        <div class="ticker-inner" id="hero-ticker-inner"><!-- injected --></div>
+      </div>
+    </div>
+    <a href="#offers" class="scroll-down-arrow" aria-label="Scroll down">
+      <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+    </a>
+  </section>
+
+  <!-- ══ OFFERS SECTION ══ -->
+  <section id="offers" class="offers-section section-fade" aria-label="Current offers and deals">
+    <div class="section-container">
+      <div class="section-header">
+        <p class="section-eyebrow">🔥 Limited Time</p>
+        <h2 class="section-title">Today's <em>Offers</em></h2>
+        <p class="section-subtitle">Handpicked deals crafted to make your visit even sweeter.</p>
+      </div>
+      <div class="offers-grid" id="offers-grid" aria-live="polite">
+        <!-- Injected by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ MENU SECTION ══ -->
+  <section id="menu" class="menu-section section-fade" aria-label="Full menu">
+    <div class="section-container">
+      <div class="section-header">
+        <p class="section-eyebrow">Our Menu</p>
+        <h2 class="section-title">Food &amp; <em>Beverages</em></h2>
+        <p class="section-subtitle">77+ items across 10 categories. Freshly made, always delicious.</p>
+      </div>
+
+      <!-- Filter Bar -->
+      <div class="filter-bar" role="group" aria-label="Category filter">
+        <button class="filter-btn active" data-filter="All"           aria-pressed="true" >All</button>
+        <button class="filter-btn"        data-filter="Hot Beverages" aria-pressed="false">☕ Hot Drinks</button>
+        <button class="filter-btn"        data-filter="Iced & Cold"   aria-pressed="false">🧊 Iced</button>
+        <button class="filter-btn"        data-filter="Bubble Tea"    aria-pressed="false">🧋 Bubble Tea</button>
+        <button class="filter-btn"        data-filter="Momos"         aria-pressed="false">🥟 Momos</button>
+        <button class="filter-btn"        data-filter="Snacks"        aria-pressed="false">🍟 Snacks</button>
+        <button class="filter-btn"        data-filter="Pizza"         aria-pressed="false">🍕 Pizza</button>
+        <button class="filter-btn"        data-filter="Sandwich"      aria-pressed="false">🥪 Sandwich</button>
+        <button class="filter-btn"        data-filter="Burger"        aria-pressed="false">🍔 Burger</button>
+        <button class="filter-btn"        data-filter="Fries"         aria-pressed="false">🍟 Fries</button>
+        <button class="filter-btn"        data-filter="Maggie"        aria-pressed="false">🍜 Maggie</button>
+        <button class="filter-btn"        data-filter="Egg Items"     aria-pressed="false">🍳 Egg</button>
+      </div>
+
+      <!-- Veg toggle -->
+      <div class="veg-toggle-row">
+        <label class="veg-toggle" for="veg-only-toggle">
+          <input type="checkbox" id="veg-only-toggle" role="switch" aria-label="Show vegetarian items only" />
+          <span class="veg-toggle-track">
+            <span class="veg-dot"></span>
+          </span>
+          <span class="veg-toggle-label">🟢 Veg Only</span>
+        </label>
+      </div>
+
+      <!-- Menu Grid -->
+      <div class="menu-grid" id="menu-grid" role="list" aria-live="polite" aria-label="Menu items"></div>
+    </div>
+  </section>
+
+  <!-- ══ STATS SECTION ══ -->
+  <section id="stats" class="stats-section section-fade" aria-label="Our achievements">
+    <div class="section-container">
+      <div class="section-header">
+        <p class="section-eyebrow">Our Journey</p>
+        <h2 class="section-title">Numbers That <em>Speak</em></h2>
+      </div>
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-icon" aria-hidden="true">😊</div>
+          <div class="stat-number" data-target="500"  id="stat-customers">0</div>
+          <div class="stat-suffix">+</div>
+          <div class="stat-label">Happy Customers</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon" aria-hidden="true">🍽️</div>
+          <div class="stat-number" data-target="77"   id="stat-items">0</div>
+          <div class="stat-suffix">+</div>
+          <div class="stat-label">Menu Items</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon" aria-hidden="true">🏆</div>
+          <div class="stat-number" data-target="5"    id="stat-years">0</div>
+          <div class="stat-suffix"></div>
+          <div class="stat-label">Years of Excellence</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon" aria-hidden="true">⭐</div>
+          <div class="stat-number stat-decimal" data-target="4.9" id="stat-rating">0</div>
+          <div class="stat-suffix">★</div>
+          <div class="stat-label">Average Rating</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ CONTACT SECTION ══ -->
+  <section id="contact" class="contact-section section-fade" aria-label="Contact and location">
+    <div class="section-container">
+      <div class="section-header">
+        <p class="section-eyebrow">Find Us</p>
+        <h2 class="section-title"><em>VIRAAMAM</em> Café</h2>
+        <p class="section-subtitle">A place where flavours meet memories. Come, sit, and savour.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info-card">
+          <div class="contact-detail">
+            <div class="contact-icon-wrap"><i class="fa-solid fa-location-dot"></i></div>
+            <div class="contact-text">
+              <h3>Address</h3>
+              <p>MRO Office Circle, Venkatagiri<br />Andhra Pradesh, India</p>
+            </div>
+          </div>
+          <div class="contact-detail">
+            <div class="contact-icon-wrap"><i class="fa-solid fa-phone"></i></div>
+            <div class="contact-text">
+              <h3>Phone</h3>
+              <a href="tel:7416674176" class="contact-phone-link">+91 74166 74176</a>
+            </div>
+          </div>
+          <div class="contact-detail">
+            <div class="contact-icon-wrap"><i class="fa-solid fa-clock"></i></div>
+            <div class="contact-text">
+              <h3>Opening Hours</h3>
+              <p>Monday – Friday: 8:00 AM – 10:00 PM</p>
+              <p>Saturday – Sunday: 9:00 AM – 11:00 PM</p>
+            </div>
+          </div>
+          <div class="contact-detail">
+            <div class="contact-icon-wrap"><i class="fa-solid fa-share-nodes"></i></div>
+            <div class="contact-text">
+              <h3>Follow Us</h3>
+              <div class="social-icons-row">
+                <a href="#" class="social-icon" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" class="social-icon" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#" class="social-icon" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                <a href="#" class="social-icon" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="contact-map-card">
+          <div class="map-placeholder">
+            <iframe
+              title="VIRAAMAM Cafe — MRO Office Circle, Venkatagiri"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d30700!2d79.5800!3d14.1600!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a4c8b5d7e8c9f1%3A0x1234567890abcdef!2sVenkatagiri%2C%20Andhra%20Pradesh!5e0!3m2!1sen!2sin!4v1687000000000!5m2!1sen!2sin"
+              width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ TERMS ══ -->
+  <section id="terms" class="terms-section section-fade" aria-label="Terms and conditions">
+    <div class="section-container">
+      <div class="section-header">
+        <p class="section-eyebrow">Legal</p>
+        <h2 class="section-title">Terms &amp; <em>Conditions</em></h2>
+      </div>
+      <div class="accordion" id="terms-accordion">
+
+        <div class="accordion-item">
+          <button class="accordion-header" aria-expanded="false" aria-controls="t1" id="t1-h">
+            <span class="accordion-icon">💰</span>
+            <span class="accordion-title">Pricing</span>
+            <span class="accordion-arrow"><i class="fa-solid fa-chevron-down"></i></span>
+          </button>
+          <div class="accordion-body" id="t1" aria-labelledby="t1-h" hidden>
+            <p>All prices are subject to change without prior notice. Menu prices may increase or decrease based on ingredient costs and seasonal availability.</p>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <button class="accordion-header" aria-expanded="false" aria-controls="t2" id="t2-h">
+            <span class="accordion-icon">📦</span>
+            <span class="accordion-title">Product Availability</span>
+            <span class="accordion-arrow"><i class="fa-solid fa-chevron-down"></i></span>
+          </button>
+          <div class="accordion-body" id="t2" aria-labelledby="t2-h" hidden>
+            <p>All menu items are subject to availability. Certain items may not be available at all times depending on stock and season.</p>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <button class="accordion-header" aria-expanded="false" aria-controls="t3" id="t3-h">
+            <span class="accordion-icon">🛒</span>
+            <span class="accordion-title">Order Policy</span>
+            <span class="accordion-arrow"><i class="fa-solid fa-chevron-down"></i></span>
+          </button>
+          <div class="accordion-body" id="t3" aria-labelledby="t3-h" hidden>
+            <p>Orders once placed cannot be cancelled. We reserve the right to refuse service. Management's decision is final and binding.</p>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <button class="accordion-header" aria-expanded="false" aria-controls="t4" id="t4-h">
+            <span class="accordion-icon">🧼</span>
+            <span class="accordion-title">Hygiene &amp; Quality</span>
+            <span class="accordion-arrow"><i class="fa-solid fa-chevron-down"></i></span>
+          </button>
+          <div class="accordion-body" id="t4" aria-labelledby="t4-h" hidden>
+            <p>We follow strict food safety standards. All items are freshly prepared upon order. Our kitchen is regularly inspected for cleanliness.</p>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <button class="accordion-header" aria-expanded="false" aria-controls="t5" id="t5-h">
+            <span class="accordion-icon">📋</span>
+            <span class="accordion-title">Taxes</span>
+            <span class="accordion-arrow"><i class="fa-solid fa-chevron-down"></i></span>
+          </button>
+          <div class="accordion-body" id="t5" aria-labelledby="t5-h" hidden>
+            <p>Applicable GST will be added to the final bill as per government regulations. Prices displayed may be exclusive of taxes.</p>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <button class="accordion-header" aria-expanded="false" aria-controls="t6" id="t6-h">
+            <span class="accordion-icon">📞</span>
+            <span class="accordion-title">Contact for Queries</span>
+            <span class="accordion-arrow"><i class="fa-solid fa-chevron-down"></i></span>
+          </button>
+          <div class="accordion-body" id="t6" aria-labelledby="t6-h" hidden>
+            <p>For queries, call <a href="tel:7416674176">7416674176</a> or visit us at MRO Office Circle, Venkatagiri.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ FOOTER ══ -->
+  <footer id="footer" class="footer">
+    <div class="footer-container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <span class="logo-icon">✦</span>
+            <span class="logo-text">VIRAAMAM</span>
+          </div>
+          <p class="footer-tagline">Where Every Bite Tells a Story</p>
+          <div class="footer-social">
+            <a href="#" class="social-icon" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="social-icon" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" class="social-icon" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+            <a href="#" class="social-icon" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <h3 class="footer-nav-title">Quick Links</h3>
+          <ul>
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#offers">Offers</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#stats">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="#terms">T&amp;C</a></li>
+            <li><a href="admin.html"><i class="fa-solid fa-lock" style="font-size:0.7em;opacity:0.6"></i> Admin</a></li>
+          </ul>
+        </nav>
+        <div class="footer-contact-info">
+          <h3 class="footer-nav-title">Get in Touch</h3>
+          <p><i class="fa-solid fa-location-dot"></i> MRO Office Circle, Venkatagiri</p>
+          <p><a href="tel:7416674176"><i class="fa-solid fa-phone" aria-hidden="true"></i> +91 74166 74176</a></p>
+          <p><i class="fa-solid fa-clock"></i> Open Daily: 8 AM – 11 PM</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 VIRAAMAM Café. All rights reserved. Crafted with ❤️ in Venkatagiri.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ══ ITEM MODAL ══ -->
+  <div id="menu-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-item-name" aria-hidden="true">
+    <div class="modal-container">
+      <button class="modal-close" id="modal-close-btn" aria-label="Close modal">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <!-- Image or emoji display -->
+      <div class="modal-media" id="modal-media">
+        <div class="modal-emoji" id="modal-emoji"></div>
+      </div>
+      <div class="modal-badge" id="modal-badge"></div>
+      <div class="modal-veg-indicator" id="modal-veg-indicator"></div>
+      <h2 class="modal-item-name" id="modal-item-name"></h2>
+      <p class="modal-description" id="modal-description"></p>
+      <div class="modal-price" id="modal-price"></div>
+      <div class="modal-details">
+        <div class="modal-detail-row">
+          <i class="fa-solid fa-location-dot"></i>
+          <span>MRO Office Circle, Venkatagiri</span>
+        </div>
+        <div class="modal-detail-row">
+          <i class="fa-solid fa-phone"></i>
+          <a href="tel:7416674176">7416674176</a>
+        </div>
+      </div>
+      <a href="tel:7416674176" class="modal-order-btn shimmer-btn" id="modal-order-btn">
+        <i class="fa-solid fa-phone"></i>
+        <span>Order Now — Call Us</span>
+      </a>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

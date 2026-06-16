@@ -1,0 +1,129 @@
+{
+  "offers": [
+    {
+      "id": "o1",
+      "title": "Happy Hours",
+      "description": "20% off on ALL beverages every day from 3 PM to 6 PM. Hot coffee, iced drinks, bubble tea — all included!",
+      "emoji": "⏰",
+      "badge": "Daily",
+      "badgeColor": "gold",
+      "validUntil": "Every Day 3–6 PM"
+    },
+    {
+      "id": "o2",
+      "title": "Combo Deal",
+      "description": "Any Burger + French Fries + Cold Coffee combo at just ₹199. Save up to ₹91!",
+      "emoji": "🎉",
+      "badge": "Hot Deal",
+      "badgeColor": "red",
+      "validUntil": "Limited Time"
+    },
+    {
+      "id": "o3",
+      "title": "Student Special",
+      "description": "Show your student ID and get 15% off on your total bill. Valid on all items.",
+      "emoji": "🎓",
+      "badge": "Students",
+      "badgeColor": "blue",
+      "validUntil": "Weekdays Only"
+    },
+    {
+      "id": "o4",
+      "title": "VIRAAMAM Platter",
+      "description": "Try our special platter — 6 Momos + Fries + Any Tea or Coffee at ₹179 only!",
+      "emoji": "🍽️",
+      "badge": "New",
+      "badgeColor": "green",
+      "validUntil": "This Month"
+    }
+  ],
+  "menu": [
+    { "id": 1,  "name": "Regular Tea",              "category": "Hot Beverages", "subcategory": "Coffee & Tea", "price": 15,  "emoji": "🍵", "description": "Classic chai brewed to perfection", "image": null, "isVeg": true,  "isFeatured": false },
+    { "id": 2,  "name": "Lemon Tea",                "category": "Hot Beverages", "subcategory": "Coffee & Tea", "price": 20,  "emoji": "🍋", "description": "Refreshing lemon-infused hot tea",   "image": null, "isVeg": true,  "isFeatured": false },
+    { "id": 3,  "name": "Green Tea",                "category": "Hot Beverages", "subcategory": "Coffee & Tea", "price": 20,  "emoji": "🍃", "description": "Light, healthy antioxidant green tea", "image": null, "isVeg": true, "isFeatured": false },
+    { "id": 4,  "name": "Badam Tea",                "category": "Hot Beverages", "subcategory": "Coffee & Tea", "price": 25,  "emoji": "🌰", "description": "Rich almond-flavoured hot tea",       "image": null, "isVeg": true,  "isFeatured": false },
+    { "id": 5,  "name": "Sulaimani Tea",             "category": "Hot Beverages", "subcategory": "Coffee & Tea", "price": 25,  "emoji": "🫖", "description": "Aromatic Malabar-style black tea",    "image": null, "isVeg": true,  "isFeatured": true  },
+    { "id": 6,  "name": "Regular Coffee",            "category": "Hot Beverages", "subcategory": "Coffee & Tea", "price": 20,  "emoji": "☕", "description": "Classic hot filter coffee",           "image": null, "isVeg": true,  "isFeatured": false },
+    { "id": 7,  "name": "French Vanilla Coffee",     "category": "Hot Beverages", "subcategory": "Coffee & Tea", "price": 40,  "emoji": "☕", "description": "Creamy French vanilla espresso",     "image": null, "isVeg": true,  "isFeatured": true  },
+    { "id": 8,  "name": "Hazulnut Coffee",           "category": "Hot Beverages", "subcategory": "Coffee & Tea", "price": 40,  "emoji": "☕", "description": "Smooth hazelnut-infused coffee",     "image": null, "isVeg": true,  "isFeatured": false },
+    { "id": 9,  "name": "Latte",                     "category": "Hot Beverages", "subcategory": "Coffee & Tea", "price": 25,  "emoji": "☕", "description": "Velvety milk and espresso latte",     "image": null, "isVeg": true,  "isFeatured": false },
+    { "id": 10, "name": "Taro Milk",                 "category": "Hot Beverages", "subcategory": "Milk Drinks",  "price": 30,  "emoji": "🥛", "description": "Sweet and creamy taro milk drink",    "image": null, "isVeg": true,  "isFeatured": false },
+    { "id": 11, "name": "Hot Chocolate",             "category": "Hot Beverages", "subcategory": "Milk Drinks",  "price": 30,  "emoji": "🍫", "description": "Rich, indulgent hot chocolate",       "image": null, "isVeg": true,  "isFeatured": true  },
+    { "id": 12, "name": "Hot Milk",                  "category": "Hot Beverages", "subcategory": "Milk Drinks",  "price": 25,  "emoji": "🥛", "description": "Warm fresh milk, plain or sweetened",  "image": null, "isVeg": true,  "isFeatured": false },
+
+    { "id": 13, "name": "Iced Tea",                  "category": "Iced & Cold",   "subcategory": "Iced Drinks",  "price": 15,  "emoji": "🧊", "description": "Chilled refreshing iced tea",          "image": null, "isVeg": true,  "isFeatured": false },
+    { "id": 14, "name": "French Vanilla Iced Coffee","category": "Iced & Cold",   "subcategory": "Iced Drinks",  "price": 20,  "emoji": "🧋", "description": "Cold French vanilla coffee over ice",   "image": null, "isVeg": true,  "isFeatured": true  },
+    { "id": 15, "name": "Hard Rock Coffee",          "category": "Iced & Cold",   "subcategory": "Iced Drinks",  "price": 20,  "emoji": "☕", "description": "Strong cold brew coffee",              "image": null, "isVeg": true,  "isFeatured": false },
+    { "id": 16, "name": "Iced Badam Tea",            "category": "Iced & Cold",   "subcategory": "Iced Drinks",  "price": 25,  "emoji": "🌰", "description": "Chilled almond tea over ice",           "image": null, "isVeg": true,  "isFeatured": false },
+    { "id": 17, "name": "Caramel Coffee",            "category": "Iced & Cold",   "subcategory": "Iced Drinks",  "price": 25,  "emoji": "🍮", "description": "Cold caramel coffee with cream swirl",  "image": null, "isVeg": true,  "isFeatured": true  },
+
+    { "id": 18, "name": "SPL Nutty Taro",            "category": "Bubble Tea",    "subcategory": "Viraamam Spl", "price": 140, "emoji": "🧋", "description": "Signature taro bubble tea with nutty notes", "image": null, "isVeg": true, "isFeatured": true },
+    { "id": 19, "name": "Bubblegum",                 "category": "Bubble Tea",    "subcategory": "Viraamam Spl", "price": 140, "emoji": "🧋", "description": "Fun bubblegum-flavoured bubble tea",         "image": null, "isVeg": true, "isFeatured": false },
+    { "id": 20, "name": "Dark Chocolate",            "category": "Bubble Tea",    "subcategory": "Viraamam Spl", "price": 140, "emoji": "🧋", "description": "Rich dark chocolate bubble tea",             "image": null, "isVeg": true, "isFeatured": true  },
+    { "id": 21, "name": "Caramel",                   "category": "Bubble Tea",    "subcategory": "Viraamam Spl", "price": 140, "emoji": "🧋", "description": "Smooth caramel bubble tea",                 "image": null, "isVeg": true, "isFeatured": false },
+    { "id": 22, "name": "French Vanilla",            "category": "Bubble Tea",    "subcategory": "Viraamam Spl", "price": 140, "emoji": "🧋", "description": "Creamy French vanilla bubble tea",          "image": null, "isVeg": true, "isFeatured": false },
+    { "id": 23, "name": "SPL Mango",                 "category": "Bubble Tea",    "subcategory": "Viraamam Spl", "price": 140, "emoji": "🧋", "description": "Fresh Alphonso mango bubble tea",           "image": null, "isVeg": true, "isFeatured": true  },
+    { "id": 24, "name": "Swiss Chocolate",           "category": "Bubble Tea",    "subcategory": "Viraamam Spl", "price": 140, "emoji": "🧋", "description": "Velvety Swiss chocolate bubble tea",        "image": null, "isVeg": true, "isFeatured": false },
+
+    { "id": 25, "name": "Mixed Veg Momos",           "category": "Momos",         "subcategory": "Veg Momos",    "price": 120, "emoji": "🥟", "description": "Steamed mixed vegetable dumplings",         "image": null, "isVeg": true,  "isFeatured": false },
+    { "id": 26, "name": "Corn & Cheese Momos",       "category": "Momos",         "subcategory": "Veg Momos",    "price": 130, "emoji": "🥟", "description": "Sweet corn and cheese stuffed momos",       "image": null, "isVeg": true,  "isFeatured": true  },
+    { "id": 27, "name": "Paneer Momos",              "category": "Momos",         "subcategory": "Veg Momos",    "price": 140, "emoji": "🥟", "description": "Soft paneer stuffed steamed momos",         "image": null, "isVeg": true,  "isFeatured": false },
+    { "id": 28, "name": "Mushroom Momos",            "category": "Momos",         "subcategory": "Veg Momos",    "price": 130, "emoji": "🥟", "description": "Earthy mushroom-filled dumplings",          "image": null, "isVeg": true,  "isFeatured": false },
+    { "id": 29, "name": "Paneer Tikka Momos",        "category": "Momos",         "subcategory": "Veg Momos",    "price": 140, "emoji": "🥟", "description": "Spiced paneer tikka stuffed momos",         "image": null, "isVeg": true,  "isFeatured": true  },
+    { "id": 30, "name": "Chicken Momos",             "category": "Momos",         "subcategory": "Non-Veg Momos","price": 140, "emoji": "🥟", "description": "Juicy chicken stuffed steamed momos",       "image": null, "isVeg": false, "isFeatured": true  },
+    { "id": 31, "name": "Chicken Tikka Momos",       "category": "Momos",         "subcategory": "Non-Veg Momos","price": 145, "emoji": "🥟", "description": "Spiced chicken tikka stuffed momos",        "image": null, "isVeg": false, "isFeatured": false },
+    { "id": 32, "name": "Chicken Cheese Momos",      "category": "Momos",         "subcategory": "Non-Veg Momos","price": 150, "emoji": "🥟", "description": "Chicken and cheese stuffed momos",          "image": null, "isVeg": false, "isFeatured": false },
+    { "id": 33, "name": "Chicken Peri Peri Momos",   "category": "Momos",         "subcategory": "Non-Veg Momos","price": 150, "emoji": "🥟", "description": "Spicy peri peri chicken momos",             "image": null, "isVeg": false, "isFeatured": true  },
+
+    { "id": 34, "name": "Onion Rings",               "category": "Snacks",        "subcategory": "Veg Snacks",   "price": 70,  "emoji": "🧅", "description": "Crispy golden battered onion rings",        "image": null, "isVeg": true,  "isFeatured": false },
+    { "id": 35, "name": "Veg Nuggets",               "category": "Snacks",        "subcategory": "Veg Snacks",   "price": 80,  "emoji": "🌿", "description": "Crunchy vegetable nuggets",                 "image": null, "isVeg": true,  "isFeatured": false },
+    { "id": 36, "name": "Veg Fingers",               "category": "Snacks",        "subcategory": "Veg Snacks",   "price": 80,  "emoji": "🌿", "description": "Golden fried veg finger strips",            "image": null, "isVeg": true,  "isFeatured": false },
+    { "id": 37, "name": "Smilies",                   "category": "Snacks",        "subcategory": "Veg Snacks",   "price": 80,  "emoji": "😊", "description": "Fun smiley-face potato snacks",             "image": null, "isVeg": true,  "isFeatured": false },
+    { "id": 38, "name": "Cheesy Corn Triangles",     "category": "Snacks",        "subcategory": "Veg Snacks",   "price": 90,  "emoji": "🌽", "description": "Crispy corn triangles loaded with cheese",  "image": null, "isVeg": true,  "isFeatured": true  },
+    { "id": 39, "name": "Chicken Nuggets",           "category": "Snacks",        "subcategory": "Non-Veg Snacks","price": 120, "emoji": "🍗", "description": "Crispy golden chicken nuggets",             "image": null, "isVeg": false, "isFeatured": true  },
+    { "id": 40, "name": "Paneer Popcorn",            "category": "Snacks",        "subcategory": "Veg Snacks",   "price": 120, "emoji": "🧀", "description": "Bite-sized crispy paneer popcorn",          "image": null, "isVeg": true,  "isFeatured": false },
+    { "id": 41, "name": "Chicken Popcorn",           "category": "Snacks",        "subcategory": "Non-Veg Snacks","price": 140, "emoji": "🍗", "description": "Crunchy bite-sized chicken popcorn",        "image": null, "isVeg": false, "isFeatured": true  },
+    { "id": 42, "name": "Paneer Samosa",             "category": "Snacks",        "subcategory": "Veg Snacks",   "price": 80,  "emoji": "🔺", "description": "Crispy samosa stuffed with spiced paneer",  "image": null, "isVeg": true,  "isFeatured": false },
+    { "id": 43, "name": "Corn Samosa",               "category": "Snacks",        "subcategory": "Veg Snacks",   "price": 90,  "emoji": "🔺", "description": "Flaky samosa filled with sweet corn",       "image": null, "isVeg": true,  "isFeatured": false },
+    { "id": 44, "name": "Cheese Balls",              "category": "Snacks",        "subcategory": "Veg Snacks",   "price": 90,  "emoji": "🧀", "description": "Golden crispy molten cheese balls",         "image": null, "isVeg": true,  "isFeatured": true  },
+    { "id": 45, "name": "Chicken Samosa",            "category": "Snacks",        "subcategory": "Non-Veg Snacks","price": 100, "emoji": "🔺", "description": "Crispy samosa stuffed with spiced chicken", "image": null, "isVeg": false, "isFeatured": false },
+    { "id": 46, "name": "Chicken Cheese Balls",      "category": "Snacks",        "subcategory": "Non-Veg Snacks","price": 140, "emoji": "🧀", "description": "Chicken-stuffed crispy cheese balls",       "image": null, "isVeg": false, "isFeatured": true  },
+
+    { "id": 47, "name": "Classic Cheese Pizza",      "category": "Pizza",         "subcategory": "Veg Pizza",    "price": 100, "emoji": "🍕", "description": "Simple and delicious classic cheese pizza", "image": null, "isVeg": true,  "isFeatured": false },
+    { "id": 48, "name": "Paneer Pizza",              "category": "Pizza",         "subcategory": "Veg Pizza",    "price": 150, "emoji": "🍕", "description": "Spiced paneer on cheesy pizza base",        "image": null, "isVeg": true,  "isFeatured": false },
+    { "id": 49, "name": "American Corn Pizza",       "category": "Pizza",         "subcategory": "Veg Pizza",    "price": 160, "emoji": "🍕", "description": "Sweet corn with cheese on pizza",           "image": null, "isVeg": true,  "isFeatured": false },
+    { "id": 50, "name": "Veg Heaven Pizza",          "category": "Pizza",         "subcategory": "Veg Pizza",    "price": 180, "emoji": "🍕", "description": "Loaded with fresh garden vegetables",       "image": null, "isVeg": true,  "isFeatured": true  },
+    { "id": 51, "name": "Chicken Tikka Pizza",       "category": "Pizza",         "subcategory": "Non-Veg Pizza","price": 180, "emoji": "🍕", "description": "Spiced chicken tikka on cheesy crust",      "image": null, "isVeg": false, "isFeatured": true  },
+    { "id": 52, "name": "Tandoori Chicken Pizza",    "category": "Pizza",         "subcategory": "Non-Veg Pizza","price": 190, "emoji": "🍕", "description": "Smoky tandoori chicken topping",            "image": null, "isVeg": false, "isFeatured": false },
+    { "id": 53, "name": "VIRAAMAM SPL Pizza",        "category": "Pizza",         "subcategory": "Specials",     "price": 220, "emoji": "🍕", "description": "Our chef's special loaded signature pizza", "image": null, "isVeg": false, "isFeatured": true  },
+    { "id": 54, "name": "Chicken Cheese Pizza",      "category": "Pizza",         "subcategory": "Non-Veg Pizza","price": 180, "emoji": "🍕", "description": "Chicken and double cheese pizza",          "image": null, "isVeg": false, "isFeatured": false },
+
+    { "id": 55, "name": "Crispy Veg Sandwich",       "category": "Sandwich",      "subcategory": "Veg",          "price": 90,  "emoji": "🥪", "description": "Crunchy fresh vegetable sandwich",          "image": null, "isVeg": true,  "isFeatured": false },
+    { "id": 56, "name": "Crispy Paneer Sandwich",    "category": "Sandwich",      "subcategory": "Veg",          "price": 130, "emoji": "🥪", "description": "Crispy paneer grilled sandwich",            "image": null, "isVeg": true,  "isFeatured": true  },
+    { "id": 57, "name": "SPL Mushroom Sandwich",     "category": "Sandwich",      "subcategory": "Veg",          "price": 120, "emoji": "🥪", "description": "Juicy mushroom special sandwich",           "image": null, "isVeg": true,  "isFeatured": false },
+    { "id": 58, "name": "Chicken Tikka Sandwich",    "category": "Sandwich",      "subcategory": "Non-Veg",      "price": 140, "emoji": "🥪", "description": "Grilled chicken tikka sandwich",            "image": null, "isVeg": false, "isFeatured": true  },
+    { "id": 59, "name": "BBQ Chicken Sandwich",      "category": "Sandwich",      "subcategory": "Non-Veg",      "price": 160, "emoji": "🥪", "description": "Smoky BBQ chicken grilled sandwich",        "image": null, "isVeg": false, "isFeatured": false },
+
+    { "id": 60, "name": "Cheesy Aloo Tikki",         "category": "Burger",        "subcategory": "Veg",          "price": 80,  "emoji": "🍔", "description": "Crispy aloo tikki burger with cheese",      "image": null, "isVeg": true,  "isFeatured": false },
+    { "id": 61, "name": "Crispy Veg Burger",         "category": "Burger",        "subcategory": "Veg",          "price": 100, "emoji": "🍔", "description": "Crunchy fresh veg burger",                  "image": null, "isVeg": true,  "isFeatured": false },
+    { "id": 62, "name": "Crispy Paneer Burger",      "category": "Burger",        "subcategory": "Veg",          "price": 130, "emoji": "🍔", "description": "Golden paneer patty burger",                "image": null, "isVeg": true,  "isFeatured": true  },
+    { "id": 63, "name": "Hot Crispy Mushroom",       "category": "Burger",        "subcategory": "Veg",          "price": 120, "emoji": "🍔", "description": "Spicy crispy mushroom burger",              "image": null, "isVeg": true,  "isFeatured": false },
+    { "id": 64, "name": "Chicken Tikka Burger",      "category": "Burger",        "subcategory": "Non-Veg",      "price": 160, "emoji": "🍔", "description": "Juicy chicken tikka burger",                "image": null, "isVeg": false, "isFeatured": true  },
+    { "id": 65, "name": "BBQ Chicken Burger",        "category": "Burger",        "subcategory": "Non-Veg",      "price": 160, "emoji": "🍔", "description": "Smoky BBQ sauce chicken burger",            "image": null, "isVeg": false, "isFeatured": false },
+    { "id": 66, "name": "Mini Chicken Cheese Burger","category": "Burger",        "subcategory": "Non-Veg",      "price": 90,  "emoji": "🍔", "description": "Mini chicken and cheese slider burger",     "image": null, "isVeg": false, "isFeatured": false },
+
+    { "id": 67, "name": "Egg Burji",                 "category": "Egg Items",     "subcategory": "Egg",          "price": 50,  "emoji": "🍳", "description": "Spicy scrambled eggs Indian style",         "image": null, "isVeg": false, "isFeatured": false },
+    { "id": 68, "name": "Bread Omelette",            "category": "Egg Items",     "subcategory": "Egg",          "price": 50,  "emoji": "🍳", "description": "Classic omelette with buttered bread",      "image": null, "isVeg": false, "isFeatured": false },
+
+    { "id": 69, "name": "French Fries (Salted)",     "category": "Fries",         "subcategory": "Fries",        "price": 70,  "emoji": "🍟", "description": "Classic crispy salted french fries",        "image": null, "isVeg": true,  "isFeatured": false },
+    { "id": 70, "name": "French Fries (Peri Peri)",  "category": "Fries",         "subcategory": "Fries",        "price": 80,  "emoji": "🍟", "description": "Spicy peri peri seasoned fries",            "image": null, "isVeg": true,  "isFeatured": false },
+    { "id": 71, "name": "American Cheesy Fries",     "category": "Fries",         "subcategory": "Fries",        "price": 120, "emoji": "🍟", "description": "Fries loaded with American cheese sauce",   "image": null, "isVeg": true,  "isFeatured": true  },
+    { "id": 72, "name": "Chilli Cheese Fries",       "category": "Fries",         "subcategory": "Fries",        "price": 130, "emoji": "🍟", "description": "Spicy chilli cheese smothered fries",       "image": null, "isVeg": true,  "isFeatured": true  },
+    { "id": 73, "name": "Chicken Loaded Fries",      "category": "Fries",         "subcategory": "Fries",        "price": 160, "emoji": "🍟", "description": "Fries loaded with spiced chicken",          "image": null, "isVeg": false, "isFeatured": true  },
+
+    { "id": 74, "name": "Regular Maggie",            "category": "Maggie",        "subcategory": "Maggie",       "price": 40,  "emoji": "🍜", "description": "Classic Maggi noodles, comfort food",       "image": null, "isVeg": true,  "isFeatured": false },
+    { "id": 75, "name": "Peri Peri Maggie",          "category": "Maggie",        "subcategory": "Maggie",       "price": 50,  "emoji": "🍜", "description": "Spicy peri peri flavoured Maggi",           "image": null, "isVeg": true,  "isFeatured": false },
+    { "id": 76, "name": "Vegetable Maggie",          "category": "Maggie",        "subcategory": "Maggie",       "price": 50,  "emoji": "🍜", "description": "Maggi loaded with fresh vegetables",        "image": null, "isVeg": true,  "isFeatured": false },
+    { "id": 77, "name": "Fry Maggie",                "category": "Maggie",        "subcategory": "Maggie",       "price": 60,  "emoji": "🍜", "description": "Pan-fried Maggi with Indian spices",        "image": null, "isVeg": true,  "isFeatured": true  }
+  ]
+}
